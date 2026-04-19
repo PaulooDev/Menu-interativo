@@ -3,7 +3,7 @@ import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.Scanner;
 
-// ==================== MODEL ====================
+
 class Pessoa {
     private String nome;
     private int idade;
@@ -45,7 +45,7 @@ class Pessoa {
     }
 }
 
-// ==================== SISTEMA ====================
+
 class SistemaMenus {
     private final Scanner scanner = new Scanner(System.in);
     private final ArrayList<Pessoa> pessoas = new ArrayList<>();
@@ -68,7 +68,7 @@ class SistemaMenus {
         } while (opcao != 0);
     }
 
-    // ==================== MENUS ====================
+
     private void menuPrincipal() {
         System.out.println("\n===== MENU =====");
         System.out.println("1 - Registrar pessoa");
@@ -78,7 +78,7 @@ class SistemaMenus {
         System.out.print("Escolha: ");
     }
 
-    // ==================== INPUT SEGURO ====================
+
     private int lerInt() {
         while (true) {
             try {
@@ -89,7 +89,7 @@ class SistemaMenus {
         }
     }
 
-    // ==================== FUNCIONALIDADES ====================
+
     private void registrarPessoa() {
         System.out.print("Nome: ");
         String nome = scanner.nextLine();
